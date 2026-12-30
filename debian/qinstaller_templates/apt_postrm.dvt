@@ -1,0 +1,9 @@
+#!/bin/sh -e
+
+if [ "$1" = "remove" ] ; then
+  set +e
+  echo "Removing s4-snapshot repositories ..."
+  rm -f /etc/apt/sources.list.d/50_s4-snapshot-extq.sources
+  rm -f /etc/apt/sources.list.d/50_s4-snapshot-extq.list
+  set -e
+fi
